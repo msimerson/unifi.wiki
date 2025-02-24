@@ -20,6 +20,8 @@ My FreeBSD 14 file server has a Realtek 8168/8111 adapter on the motherboard. Wh
 
 Yes, I tried more than once, with comparable results each time.
 
+---
+
 ### Intel Pro/1000
 
 I happened to have an old Intel PCI card sitting around so I dropped it in:
@@ -38,7 +40,26 @@ I happened to have an old Intel PCI card sitting around so I dropped it in:
 
 That is substantially better.
 
+---
+
 ### Intel X550
 
 I just ordered this card and I'll test after it arrives.
 
+---
+
+### USG 3P
+
+For perspective, this is the performance of a 3P on CenturyLink (PPPoE + VLAN) with IDS enabled:
+
+```
+✓ ISP: 174.21.153.190 (CenturyLink) [47.6901, -122.3747] 
+✓ Found 20 Public Servers
+
+✓ Test Server: [1782] 9.87km Seattle, WA (United States) by Comcast
+✓ Latency: 8.407346ms Jitter: 3.61788ms Min: 4.735218ms Max: 14.204937ms
+✓ Packet Loss Analyzer: Running in background (<= 30 Secs)
+✓ Download: 70.69 Mbps (Used: 86.50MB) (Latency: 38ms Jitter: 16ms Min: 7ms Max: 60ms)
+✓ Upload: 90.57 Mbps (Used: 110.30MB) (Latency: 44ms Jitter: 29ms Min: 12ms Max: 120ms)
+✓ Packet Loss: N/A
+```
