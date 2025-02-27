@@ -51,16 +51,16 @@ Upload: 63.83 Mbit/s
 
 ## Ubuntu trixie
 
-Ubuntu Trixie sees the PCIe card (lspci) but my attempts to enable it failed.
+Ubuntu Trixie 24.10 sees the PCIe card (lspci, lshw) but my attempts to enable by installing r8168-dkms failed to get it working.
 
-### Ethernet
+### Ethernet (eth0)
 
 ```
 Download: 712.21 Mbit/s
 Upload: 762.57 Mbit/s
 ```
 
-### WiFi (1x1, WiFi 5)
+### WiFi (wlan0, 1x1, WiFi 5)
 
 ```
 Download: 60.08 Mbit/s
