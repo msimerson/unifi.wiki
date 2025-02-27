@@ -5,6 +5,7 @@
 - Test Command: `speedtest -s 8864`
   - ✓ Test Server: [8864] 0.00km Seattle, WA by CenturyLink
   - from CenturyLink (174.21.67.56)...
+- Multiple tests were run, the fastest results are shown.
 
 ## Why?
 
@@ -56,7 +57,7 @@ Ubuntu Trixie 24.10 sees the PCIe card (lspci, lshw) but my attempts to enable b
 ### Ethernet (eth0)
 
 ```
-Download: 712.21 Mbit/s
+Download: 859.35 Mbit/s
 Upload: 762.57 Mbit/s
 ```
 
