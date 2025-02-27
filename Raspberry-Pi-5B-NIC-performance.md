@@ -5,7 +5,7 @@
 - Ubuntu Trixie sees the PCIe card (lspci) but attempts to enable it failed
 
 
-## pi5b - FreeBSD 14 - Ethernet PCIe
+## FreeBSD 14 - Ethernet PCIe
 
 ```
 @pi5:~ # speedtest-go -s 8864
@@ -18,7 +18,9 @@
 
 ---
 
-## pi5b - Raspberry OS - Ethernet
+## Raspberry OS
+
+### Ethernet
 
 ```
 root@pi5:~# speedtest --server 1782
@@ -29,7 +31,7 @@ Upload: 0.42 Mbit/s
 ```
 ---
 
-## pi5b - Raspberry OS - Ethernet PCIe
+### Ethernet PCIe
 
 ```
 root@pi5:~# speedtest --server 1782
@@ -41,19 +43,9 @@ Upload: 0.42 Mbit/s
 
 ---
 
-## pi5b - Ubuntu trixie - WiFi (1x1, WiFi 5)
+## Ubuntu trixie
 
-```
-root@pi5:~# speedtest --server 8864
-Testing from CenturyLink (174.21.67.56)...
-Hosted by CenturyLink (Seattle, WA) [9.86 km]: 13.355 ms
-Download: 60.08 Mbit/s
-Upload: 66.57 Mbit/s
-```
-
----
-
-## pi5b - Ubuntu trixie - Ethernet
+### Ethernet
 
 ```
 root@pi5:~# speedtest --server 8864
@@ -61,4 +53,14 @@ Testing from CenturyLink (174.21.67.56)...
 Hosted by CenturyLink (Seattle, WA) [9.86 km]: 9.409 ms
 Download: 712.21 Mbit/s
 Upload: 762.57 Mbit/s
+```
+
+### WiFi (1x1, WiFi 5)
+
+```
+root@pi5:~# speedtest --server 8864
+Testing from CenturyLink (174.21.67.56)...
+Hosted by CenturyLink (Seattle, WA) [9.86 km]: 13.355 ms
+Download: 60.08 Mbit/s
+Upload: 66.57 Mbit/s
 ```
