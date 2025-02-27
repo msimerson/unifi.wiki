@@ -39,20 +39,6 @@ I just ordered this card and I'll test after it arrives.
 
 ---
 
-### Raspberry Pi 5B
-
-FreeBSD 14 with Waveshare 26848 PCIe Ethernet card
-
-```
-@pi5:~ # speedtest-go -s 8864
-✓ Test Server: [8864] 0.00km Seattle, WA by CenturyLink
-✓ Latency: 3.039572ms Jitter: 259.578µs Min: 2.677445ms Max: 3.574334ms
-✓ Download: 890.08 Mbps (Used: 1137.17MB) (Latency: 9ms Jitter: 3ms Min: 2ms Max: 15ms)
-✓ Upload: 672.70 Mbps (Used: 823.94MB) (Latency: 8ms Jitter: 4ms Min: 3ms Max: 17ms)
-```
-
----
-
 ### USG 3P
 
 For perspective, this is the performance of a 3P on CenturyLink (PPPoE + VLAN) with IDS enabled:
