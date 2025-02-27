@@ -1,6 +1,11 @@
-Testing conducted on 2025-02-26 on Quantum 940/940 Mb service.
+- Hardware: Raspberry Pi 5B with WaveShare PCIe card
+- Date: 2025-02-26
+- Service: Quantum 940/940 Mbps
+- FreeBSD doesn't have support for the built-in NIC or WiFi
+- Ubuntu Trixie sees the PCIe card (lspci) but attempts to enable it failed
 
-## pi5b - FreeBSD 14 - Ethernet Hat
+
+## pi5b - FreeBSD 14 - Ethernet PCIe
 
 ```
 @pi5:~ # speedtest-go -s 8864
@@ -13,7 +18,7 @@ Testing conducted on 2025-02-26 on Quantum 940/940 Mb service.
 
 ---
 
-## pi5b - Raspberry OS - Ethernet Hat
+## pi5b - Raspberry OS - Ethernet PCIe
 
 ```
 root@pi5:~# speedtest --server 1782
