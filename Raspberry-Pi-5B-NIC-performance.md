@@ -1,4 +1,4 @@
-- Hardware: Raspberry Pi 5B with WaveShare PCIe card
+- Hardware: Raspberry Pi 5B with WaveShare 26848 PCIe card
 - Date: 2025-02-26
 - Service: Quantum 940/940 Mbps
 - FreeBSD doesn't have support for the built-in NIC or WiFi
