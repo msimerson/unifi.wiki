@@ -64,6 +64,6 @@ Upload: 762.57 Mbit/s
 ### WiFi (wlan0, 1x1, WiFi 5)
 
 ```
-Download: 60.08 Mbit/s
-Upload: 66.57 Mbit/s
+Download: 68.37 Mbit/s
+Upload: 90.77 Mbit/s
 ```
