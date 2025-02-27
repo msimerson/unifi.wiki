@@ -18,6 +18,17 @@
 
 ---
 
+## pi5b - Raspberry OS - Ethernet
+
+```
+root@pi5:~# speedtest --server 1782
+Testing from CenturyLink (174.21.67.56)...
+Hosted by Comcast (Seattle, WA) [9.86 km]: 4.633 ms
+Download: 739.22 Mbit/s
+Upload: 0.42 Mbit/s
+```
+---
+
 ## pi5b - Raspberry OS - Ethernet PCIe
 
 ```
@@ -28,17 +39,6 @@ Download: 738.67 Mbit/s
 Upload: 0.42 Mbit/s
 ```
 
----
-
-## pi5b - Raspberry OS - Ethernet
-
-```
-root@pi5:~# speedtest --server 1782
-Testing from CenturyLink (174.21.67.56)...
-Hosted by Comcast (Seattle, WA) [9.86 km]: 4.633 ms
-Download: 739.22 Mbit/s
-Upload: 0.42 Mbit/s
-```
 ---
 
 ## pi5b - Ubuntu trixie - WiFi (1x1, WiFi 5)
